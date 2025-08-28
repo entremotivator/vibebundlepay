@@ -1,0 +1,16 @@
+id,metric,value,period,category,change,changeType,description,generatedDate
+1,Total Spend,127450,monthly,financial,12.5,positive,Total business spending for current month,2024-01-15
+2,Pending Bills,23,current,operational,-8,positive,Bills awaiting approval or processing,2024-01-15
+3,Active Vendors,156,current,vendor,3,positive,Currently active vendor relationships,2024-01-15
+4,Avg Processing Time,47,current,efficiency,-13,positive,Average time to process payments in seconds,2024-01-15
+5,Software Spending,45000,monthly,category,15,negative,Monthly spending on software and subscriptions,2024-01-15
+6,Infrastructure Costs,32000,monthly,category,8,positive,Cloud and infrastructure monthly costs,2024-01-15
+7,Marketing Expenses,28000,monthly,category,22,negative,Marketing and advertising spend,2024-01-15
+8,Office Supplies,12000,monthly,category,-5,positive,Office supplies and materials,2024-01-15
+9,Travel Expenses,10000,monthly,category,35,negative,Business travel and entertainment,2024-01-15
+10,Payment Success Rate,98.5,monthly,performance,2.1,positive,Percentage of successful payment processing,2024-01-15
+11,Vendor Satisfaction,4.2,current,quality,0.3,positive,Average vendor rating and satisfaction score,2024-01-15
+12,Cost Savings,2400,monthly,efficiency,18,positive,Amount saved through vendor consolidation,2024-01-15
+13,Budget Variance,5.2,monthly,financial,-2.8,positive,Percentage variance from monthly budget,2024-01-15
+14,Cash Flow,15000,monthly,financial,8.5,positive,Net cash flow for the month,2024-01-15
+15,Approval Time,24,current,efficiency,-6,positive,Average bill approval time in hours,2024-01-15

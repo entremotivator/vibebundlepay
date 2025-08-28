@@ -1,0 +1,11 @@
+id,name,category,email,phone,address,website,status,totalSpent,lastPayment,rating,paymentTerms,taxId,logo
+1,Microsoft Corporation,Software & Subscriptions,billing@microsoft.com,+1 (800) 642-7676,"Redmond, WA, USA",https://microsoft.com,active,24500.00,2024-01-12,5,Net 30,91-1144442,
+2,AWS (Amazon Web Services),Infrastructure,billing@aws.amazon.com,+1 (206) 266-4064,"Seattle, WA, USA",https://aws.amazon.com,active,38200.00,2024-01-10,5,Net 15,91-1144442,
+3,Slack Technologies,Software & Subscriptions,billing@slack.com,+1 (415) 630-7943,"San Francisco, CA, USA",https://slack.com,active,8900.00,2024-01-09,4,Net 30,26-4414778,
+4,Netflix,Software & Subscriptions,billing@netflix.com,+1 (408) 540-3700,"Los Gatos, CA, USA",https://netflix.com,active,1800.00,2024-01-11,5,Net 30,77-0467272,https://cdn.brandfetch.io/idQD16GSD8/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B
+5,Spotify,Software & Subscriptions,billing@spotify.com,+1 (212) 500-2000,"New York, NY, USA",https://spotify.com,active,2400.00,2024-01-13,5,Net 30,26-1565283,https://cdn.brandfetch.io/id20mQyGeY/theme/dark/symbol.svg?c=1dxbfHSJFAPEGdCLU4o5B
+6,Office Depot,Office Supplies,corporate@officedepot.com,+1 (561) 438-4800,"Boca Raton, FL, USA",https://officedepot.com,active,2156.78,2024-01-05,3,Net 30,59-0934628,
+7,Google Workspace,Software & Subscriptions,workspace-billing@google.com,+1 (650) 253-0000,"Mountain View, CA, USA",https://workspace.google.com,active,7200.00,2024-01-08,5,Net 15,61-1767919,
+8,Adobe Systems,Software & Subscriptions,billing@adobe.com,+1 (408) 536-6000,"San Jose, CA, USA",https://adobe.com,active,5999.88,2024-01-05,4,Net 30,95-2748906,
+9,Salesforce,Software & Subscriptions,billing@salesforce.com,+1 (415) 901-7000,"San Francisco, CA, USA",https://salesforce.com,inactive,12000.00,2023-12-15,4,Net 30,94-3320693,
+10,Zoom Video Communications,Software & Subscriptions,billing@zoom.us,+1 (888) 799-9666,"San Jose, CA, USA",https://zoom.us,active,3600.00,2024-01-01,5,Net 30,46-2238291,

@@ -1,0 +1,16 @@
+id,type,vendor,vendorId,amount,date,status,method,reference,category,description,approvedBy
+1,outgoing,Microsoft Corporation,1,2450.00,2024-01-12,completed,ACH,PAY-2024-001,Software,Office 365 Annual License Payment,Sarah Chen
+2,incoming,Client Payment - Acme Corp,,15000.00,2024-01-11,completed,Wire Transfer,REC-2024-001,Revenue,Monthly Service Payment,
+3,outgoing,Netflix,4,150.00,2024-01-11,completed,Credit Card,PAY-2024-003,Software,Netflix Business Subscription,Michael Johnson
+4,outgoing,Spotify,5,200.00,2024-01-13,completed,Credit Card,PAY-2024-004,Software,Spotify Business Premium,Emily Davis
+5,outgoing,AWS (Amazon Web Services),2,3200.00,2024-01-10,processing,Credit Card,PAY-2024-002,Infrastructure,AWS Cloud Services,David Wilson
+6,outgoing,Slack Technologies,3,890.00,2024-01-09,completed,ACH,PAY-2024-005,Software,Slack Pro Plan Quarterly,Jessica Brown
+7,outgoing,Google Workspace,7,720.00,2024-01-08,scheduled,ACH,PAY-2024-006,Software,Google Workspace Business,Robert Taylor
+8,outgoing,Office Depot,6,156.78,2024-01-07,completed,Credit Card,PAY-2024-007,Office Supplies,Office Supplies Purchase,Amanda Miller
+9,incoming,Client Payment - TechStart LLC,,8500.00,2024-01-06,completed,ACH,REC-2024-002,Revenue,Project Milestone Payment,
+10,outgoing,Adobe Creative Cloud,8,599.88,2024-01-05,completed,Credit Card,PAY-2024-008,Software,Adobe Creative Suite License,Christopher Anderson
+11,outgoing,Zoom Video Communications,10,360.00,2024-01-04,completed,Credit Card,PAY-2024-009,Software,Zoom Pro Monthly Plan,Lisa Garcia
+12,incoming,Client Payment - Global Corp,,25000.00,2024-01-03,completed,Wire Transfer,REC-2024-003,Revenue,Quarterly Service Agreement,
+13,outgoing,Microsoft Corporation,1,850.00,2024-01-02,completed,ACH,PAY-2024-010,Software,Azure Additional Services,James Martinez
+14,outgoing,AWS (Amazon Web Services),2,2800.00,2024-01-01,completed,Credit Card,PAY-2024-011,Infrastructure,AWS December Usage,Michelle Lopez
+15,incoming,Client Payment - StartupXYZ,,5500.00,2023-12-30,completed,ACH,REC-2023-045,Revenue,Development Services Payment,

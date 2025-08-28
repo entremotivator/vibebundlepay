@@ -1,0 +1,11 @@
+id,vendor,vendorId,amount,dueDate,status,invoiceNumber,uploadDate,category,description,approvedBy,paidDate
+1,Microsoft Corporation,1,2450.00,2024-01-15,pending,MS-2024-001,2024-01-10,Software & Subscriptions,Office 365 Business Premium - Annual License,,
+2,AWS (Amazon Web Services),2,3200.00,2024-01-12,approved,AWS-INV-789,2024-01-08,Infrastructure,EC2 and S3 Storage - December Usage,Sarah Chen,
+3,Netflix,4,150.00,2024-01-16,approved,NFLX-2024-001,2024-01-11,Software & Subscriptions,Netflix Business Plan - Monthly Subscription,Michael Johnson,
+4,Spotify,5,200.00,2024-01-17,pending,SPOT-2024-001,2024-01-13,Software & Subscriptions,Spotify Business Premium - Monthly Plan,,
+5,Slack Technologies,3,890.00,2024-01-20,processing,SLACK-2024-Q1,2024-01-09,Software & Subscriptions,Slack Pro Plan - Quarterly Billing,Emily Davis,2024-01-09
+6,Office Depot,6,156.78,2024-01-18,rejected,OD-45632,2024-01-05,Office Supplies,Office Supplies and Stationery,,
+7,Google Workspace,7,720.00,2024-01-25,scheduled,GWS-2024-JAN,2024-01-11,Software & Subscriptions,Google Workspace Business Standard,David Wilson,
+8,Adobe Systems,8,599.88,2024-01-22,approved,ADBE-2024-001,2024-01-07,Software & Subscriptions,Adobe Creative Cloud for Teams,Jessica Brown,
+9,Zoom Video Communications,10,360.00,2024-01-19,completed,ZOOM-2024-001,2024-01-06,Software & Subscriptions,Zoom Pro Plan - Monthly,Robert Taylor,2024-01-06
+10,Microsoft Corporation,1,1200.00,2024-01-28,pending,MS-2024-002,2024-01-14,Software & Subscriptions,Azure Cloud Services - Monthly Usage,,
